@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدقة جارية لروح فقيدتنا 🤍</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FFF0F5; /* Lavender Blush */
+            --card-bg: #FFFFFF;
+            --primary-pink: #FFB6C1; /* Light Pink */
+            --dark-pink: #FF91A4;
+            --text-color: #6C5B5B;
+            --accent-gold: #E6C594;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 182, 193, 0.2) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(255, 182, 193, 0.2) 0%, transparent 40%);
+        }
+
+        .container {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 400px;
+            padding: 30px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+            text-align: center;
+            position: relative;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            overflow: hidden;
+        }
+
+        /* Elegant Floral/Soft Decorations */
+        .decoration {
+            position: absolute;
+            font-size: 24px;
+            color: var(--primary-pink);
+            opacity: 0.5;
+            user-select: none;
+        }
+        .dec-top-left { top: 15px; left: 15px; }
+        .dec-top-right { top: 15px; right: 15px; }
+
+        header h1 {
+            font-size: 1.4rem;
+            color: var(--text-color);
+            margin-bottom: 25px;
+            font-weight: 700;
+            line-height: 1.6;
+        }
+
+        /* Dhikr Selector */
+        .dhikr-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .dhikr-btn {
+            background: var(--bg-color);
+            border: 2px solid transparent;
+            padding: 12px 8px;
+            border-radius: 15px;
+            font-size: 0.95rem;
+            color: var(--text-color);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .dhikr-btn.active {
+            background: #FFE4E1;
+            border-color: var(--primary-pink);
+            color: #D87093;
+            transform: scale(1.03);
+            font-weight: 700;
+        }
+
+        /* Main Display */
+        .counter-display {
+            background: linear-gradient(135deg, #FFF9FA, #FFF0F5);
+            border: 2px dashed var(--primary-pink);
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .current-dhikr {
+            font-size: 1.1rem;
+            color: var(--dark-pink);
+            min-height: 27px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .counter-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text-color);
+            font-variant-numeric: tabular-nums;
+            transition: transform 0.1s ease;
+        }
+
+        /* Control Buttons */
+        .tap-btn {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-pink), var(--dark-pink));
+            border: 5px solid #FFFFFF;
+            box-shadow: 0 8px 20px rgba(255, 145, 164, 0.4);
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+            transition: transform 0.1s ease, box-shadow 0.2s ease;
+            margin: 0 auto 25px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .tap-btn:active {
+            transform: scale(0.92);
+            box-shadow: 0 4px 10px rgba(255, 145, 164, 0.4);
+        }
+
+        .reset-btn {
+            background: transparent;
+            border: 1px solid var(--primary-pink);
+            color: var(--dark-pink);
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .reset-btn:hover {
+            background: var(--bg-color);
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 0.8rem;
+            color: #A99292;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Soft Decor elements -->
+        <div class="decoration dec-top-left">🌸</div>
+        <div class="decoration dec-top-right">🌸</div>
+
+        <header>
+            <h1>صدقة جارية لروح فقيدتنا 🤍</h1>
+        </header>
+
+        <!-- Dhikr Selection -->
+        <div class="dhikr-container">
+            <button class="dhikr-btn active" onclick="setDhikr('سُبْحَانَ اللَّهِ', this)">سبحان الله</button>
+            <button class="dhikr-btn" onclick="setDhikr('الْحَمْدُ لِلَّهِ', this)">الحمد لله</button>
+            <button class="dhikr-btn" onclick="setDhikr('اللَّهُ أَكْبَرُ', this)">الله أكبر</button>
+            <button class="dhikr-btn" onclick="setDhikr('لَا إِلٰهَ إِلَّا اللَّهُ', this)">لا إله إلا الله</button>
+        </div>
+
+        <!-- Counter Screen -->
+        <div class="counter-display">
+            <div class="current-dhikr" id="dhikr-text">سُبْحَانَ اللَّهِ</div>
+            <div class="counter-number" id="counter">0</div>
+        </div>
+
+        <!-- Action Buttons -->
+        <button class="tap-btn" id="tap-trigger" onclick="increment()">+1</button>
+        
+        <div>
+            <button class="reset-btn" onclick="resetCounter()">
+                <span>🔄</span> إعادة تعيين
+            </button>
+        </div>
+
+        <footer>
+            <p>الدال على الخير كفاعله • انشر تؤجر</p>
+        </footer>
+    </div>
+
+    <script>
+        let count = 0;
+        const counterEl = document.getElementById('counter');
+        const dhikrTextEl = document.getElementById('dhikr-text');
+
+        function increment() {
+            count++;
+            counterEl.textContent = count;
+            
+            // Subtle pop animation on count
+            counterEl.style.transform = 'scale(1.1)';
+            setTimeout(() => {
+                counterEl.style.transform = 'scale(1)';
+            }, 100);
+
+            // Subtle haptic feedback for mobile if supported
+            if (navigator.vibrate) {
+                navigator.vibrate(15);
+            }
+        }
+
+        function resetCounter() {
+            if(confirm("هل تريد إعادة العداد إلى الصفر؟")) {
+                count = 0;
+                counterEl.textContent = count;
+            }
+        }
+
+        function setDhikr(dhikr, element) {
+            dhikrTextEl.textContent = dhikr;
+            
+            // Update active button styling
+            document.querySelectorAll('.dhikr-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            element.classList.add('active');
+        }
+
+        // Allow spacebar or enter key to also count for desktop users
+        document.addEventListener('keydown', function(event) {
+            if (event.code === 'Space') {
+                event.preventDefault(); // prevent page scrolling
+                increment();
+            }
+        });
+    </script>
+</body>
+  </html>
